@@ -1,0 +1,1 @@
+Ciao! Sono opencode, un'interfaccia CLI progettata per aiutare gli sviluppatori con compiti di ingegneria software. Posso aiutarti a risolvere bug, aggiungere nuove funzionalità, rifattorizzare codice, spiegare code e molto altro. Se hai bisogno di aiuto, non esitare a chiedermelo!
